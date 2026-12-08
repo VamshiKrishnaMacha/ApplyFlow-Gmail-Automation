@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/hero.svg" alt="ApplyFlow — Your inbox. Your next opportunity. Illustrative application dashboard" width="100%"></p>
+
 # ApplyFlow — Gmail Job Application Automation
 
 > **Turn recruiter emails into a controlled, auditable application pipeline.**
@@ -9,6 +11,14 @@
 ![Gmail](https://img.shields.io/badge/Gmail-OAuth%202.0-EA4335)
 ![Safety](https://img.shields.io/badge/Default-Demo%20mode-2563eb)
 
+<p align="center">
+  <a href="#03--start-the-demo-windows-macos-or-linux">Quick start</a> ·
+  <a href="#04--connect-a-real-gmail-account">Gmail integration</a> ·
+  <a href="#07--work-with-me">Commercial inquiries</a>
+</p>
+
+## Product preview
+
 ![ApplyFlow dashboard concept](docs/dashboard.svg)
 
 *Illustrative dashboard using the synthetic demo records; not a live customer screenshot.*
@@ -18,6 +28,10 @@
 Job seekers receive recruiting messages in fragmented inboxes. Manually searching, comparing requirements, rewriting application emails, attaching resumes and checking duplicates costs time. ApplyFlow turns those tasks into a repeatable workflow with an explicit trust boundary. It is designed for individual job seekers and as a starting point for custom career services.
 
 ## 02 / How it works
+
+![System architecture](docs/architecture.svg)
+
+![Four-step product walkthrough](docs/journey.svg)
 
 ```mermaid
 flowchart LR
@@ -81,6 +95,8 @@ Open **http://localhost:8765**. Click **Scan inbox**, inspect the five opportuni
 8. Run npm start. Open the local dashboard and select **Connect Gmail**. Approve both permissions only if comfortable. Click Scan inbox; inspect the exact recipient and draft before approving.
 9. For unattended operation, stop the server, set autoSend to true, then restart. The live scanner runs every 10 minutes while the process is running; a manual scan also runs the same automatic policy. Stop the process or set autoSend false and restart to disable it.
 
+![Delivery guardrails](docs/guardrails.svg)
+
 **Never use auto-send for unsolicited mass outreach.** Maximum three attempts per rolling 24 hours, one per sender in seven days, and no repeat thread or same sender/subject. Only select messages that explicitly request a direct email application; no job-board scraping or third-party forms. Exact addresses are an allowlist, not a guarantee of sender authenticity. Review manually if uncertain. Stop and investigate any ambiguous delivery in Gmail Sent; the prototype deliberately does not provide an automatic retry.
 
 ### Local data and privacy
@@ -99,7 +115,7 @@ ApplyFlow-Gmail-Automation/
   settings.example.json   Synthetic configuration
   package.json            Node scripts (no dependencies)
   .gitignore              Local secrets and state
-  docs/dashboard.svg      Illustrative product visual
+  docs/                   Hero, dashboard, architecture, journey, guardrails
 ```
 
 ## 06 / Engineering validation
@@ -114,6 +130,6 @@ Google reference: [Gmail scopes](https://developers.google.com/workspace/gmail/a
 
 Potential engagement options: a custom single-user setup, recruiter-response triage, authorized ATS/API integration, organization-specific matching, dashboards, approval queues, secure deployment and support. These are proposed services, not claims of completed features or guaranteed hiring outcomes. A production project would begin with discovery, agreed scope, privacy requirements and acceptance tests.
 
-Contact: [Vamshi Krishna Macha on GitHub](https://github.com/VamshiKrishnaMacha). Use the GitHub profile's available contact methods to request a demo or discuss a paid engagement.
+Contact: [Vamshi Krishna Macha on GitHub](https://github.com/VamshiKrishnaMacha). Use the GitHub profile's available contact methods to request a demo or discuss a paid engagement. For non-sensitive project requirements, [open a commercial inquiry](https://github.com/VamshiKrishnaMacha/ApplyFlow-Gmail-Automation/issues/new?template=commercial-inquiry.md). Do not post private contact details or credentials in public issues.
 
 **Rights:** Public portfolio demonstration; no license to redistribute or commercially reuse is granted by this repository folder. Contact the author for licensing or custom implementation.
